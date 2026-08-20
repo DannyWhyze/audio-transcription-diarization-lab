@@ -1,0 +1,7 @@
+{
+  "mic_device": "Default Microphone",
+  "sys_device": "Default System Audio",
+  "rec_mode": "both",
+  "hf_token": "",
+  "keep_models_in_vram": false
+}

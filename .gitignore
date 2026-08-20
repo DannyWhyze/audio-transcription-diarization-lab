@@ -1,0 +1,44 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments & Caches
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+
+# IDEs & System files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build & Packaging outputs
+build/
+dist/
+*.egg-info/
+
+# Environment files & Secrets
+.env
+.env.local
+skills-lock.json
+
+# Agent & system directories
+.claude/
+.agents/
+
+# Project-specific Data & Internal Notes
+data/input/*
+!data/input/.gitkeep
+data/output/*
+!data/output/.gitkeep
+data/config.json
+app_error.log
+_temp_dist_data_backup/
+/docs_dw
+

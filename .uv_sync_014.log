@@ -1,0 +1,19 @@
+Resolved 167 packages in 1.36s
+Downloading pyside6-essentials (73.3MiB)
+Downloading pyside6-addons (160.4MiB)
+Downloading shiboken6 (1.2MiB)
+ Downloaded shiboken6
+ Downloaded pyside6-essentials
+ Downloaded pyside6-addons
+Prepared 4 packages in 19.81s
+warning: Failed to uninstall package at .venv\Lib\site-packages\zstandard-0.25.0.dist-info due to missing `RECORD` file. Installation may result in an incomplete environment.
+Uninstalled 1 package in 0.28ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 4 packages in 34.18s
+ + pyside6==6.11.2
+ + pyside6-addons==6.11.2
+ + pyside6-essentials==6.11.2
+ + shiboken6==6.11.2
+ - zstandard==0.25.0

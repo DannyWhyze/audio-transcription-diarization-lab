@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whisper-lab-app"
+version = "0.1.0"
+description = "Whisper & Pyannote Desktop Application"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate",
+    "bitsandbytes",
+    "dotenv>=0.9.9",
+    "fastapi>=0.138.0",
+    "huggingface_hub",
+    "librosa",
+    "numpy>=2.4.6",
+    "pyannote-audio>=4.0.7",
+    "pyside6>=6.6.0",
+    "regex>=2026.5.9",
+    "safetensors",
+    "soundcard>=0.4.6",
+    "sounddevice",
+    "soundfile",
+    "tokenizers",
+    "torch",
+    "torchaudio",
+    "transformers>=4.57.6",
+    "uvicorn>=0.49.0",
+    "websocket-client",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchaudio = { index = "pytorch-cu128" }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.21.0",
+    "pytest>=9.1.1",
+    "ruff",
+]
